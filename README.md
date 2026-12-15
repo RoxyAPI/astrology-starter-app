@@ -7,6 +7,8 @@
 
 Open-source React Native (Expo) template for a Western astrology app: daily, weekly, and monthly horoscopes, natal charts, synastry, composite charts, compatibility scoring, live planetary positions, current moon phase, and the full zodiac reference. Built on the [Roxy](https://roxyapi.com) Astrology API and the official [@roxyapi/sdk](https://www.npmjs.com/package/@roxyapi/sdk). One API key, every astrology endpoint, full control over your native UI. Verified against NASA JPL Horizons.
 
+MIT licensed. Runs on a RoxyAPI key: a free 14-day trial key on request at [roxyapi.com/contact](https://roxyapi.com/contact?subject=trial), or any plan from $39 a month for every domain.
+
 Fork it, set one environment variable, and ship.
 
 ## Screenshots
@@ -55,7 +57,7 @@ npm install
 
 ### 2. Get your API key
 
-Get instant access at **[roxyapi.com/pricing](https://roxyapi.com/pricing)**. One key unlocks every astrology endpoint. Add it to `.env`:
+Get instant access at **[roxyapi.com/pricing](https://roxyapi.com/pricing)**, or ask for a free 14-day trial key at [roxyapi.com/contact](https://roxyapi.com/contact?subject=trial). One key unlocks every astrology endpoint. Add it to `.env`:
 
 ```
 EXPO_PUBLIC_ROXY_API_KEY=your-api-key-here
@@ -190,7 +192,7 @@ src/
 - **Breadth.** Western astrology plus Vedic astrology, forecast, human design, Chinese astrology, feng shui, Mesoamerican astrology, vastu, numerology, kabbalah, tarot, biorhythm, ayurveda, I Ching, crystals, dreams, and angel numbers under one key.
 - **Type-safe.** The SDK types come from one OpenAPI pipeline, so response shapes cannot drift from what the API returns.
 - **Accurate.** Calculations are verified against NASA JPL Horizons.
-- **Eight languages.** Pass `query: { lang }` on the reading endpoints for interpretations in English, Hindi, Turkish, Spanish, German, Portuguese, French, or Russian.
+- **10+ languages.** Pass `query: { lang }` on the reading endpoints for interpretations in languages including English, Hindi, Turkish, Spanish, German, Portuguese, French, and Russian.
 - **Remote MCP.** Connect AI agents to every astrology endpoint at `roxyapi.com/mcp/astrology`, no local setup.
 
 ## Links
